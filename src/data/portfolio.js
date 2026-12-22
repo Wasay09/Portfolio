@@ -14,7 +14,7 @@ export const profile = {
   phoneHref: 'tel:+16476433196',
   github: 'https://github.com/Wasay09',
   // Replace with your exact LinkedIn profile URL to display a direct LinkedIn link
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/wasay-syed-2b3500331/',
   summary:
     'Building software that solves real bottlenecks — from real-time ER triage systems and AI-powered browser extensions to memory-safe C engines and 10GB+ data pipelines.',
 }
