@@ -1,7 +1,5 @@
 # Wasayuddin Syed — Portfolio
 
-Personal software engineering portfolio website designed for hiring managers and recruiters, highlighting featured projects (**Cura** and **FocusIn**), systems and data engineering work, technical skills, experience, and education.
-
 **Live Site:** [wasayuddinsyed.me](https://wasayuddinsyed.me)
 
 ---
