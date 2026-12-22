@@ -20,7 +20,7 @@ export default function Contact() {
             </h2>
 
             <p className="font-sans text-base text-paper/80 max-w-xl mx-auto leading-relaxed mb-9">
-              I&apos;m actively seeking co-op and internship opportunities where I can ship reliable software, learn from strong engineering teams, and contribute from day one. Based in {profile.location} — open to local and remote roles.
+              I&apos;m actively seeking co-op and internship opportunities where I can ship reliable software, learn from strong engineering teams, and contribute from day one. Based in {profile.location} — open to relocation.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3.5">
