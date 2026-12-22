@@ -1,30 +1,41 @@
-import { Syne, DM_Mono } from 'next/font/google'
+import { Fraunces, Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google'
 import './globals.css'
 
-const syne = Syne({
+const fraunces = Fraunces({
   subsets: ['latin'],
-  weight: ['400', '600', '700', '800'],
-  variable: '--font-syne',
+  weight: ['400', '500', '600', '700'],
+  style: ['normal', 'italic'],
+  variable: '--font-fraunces',
   display: 'swap',
 })
 
-const dmMono = DM_Mono({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  weight: ['300', '400', '500'],
-  variable: '--font-dm-mono',
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-jakarta',
+  display: 'swap',
+})
+
+const jetbrains = JetBrains_Mono({
+  subsets: ['latin'],
+  weight: ['400', '500', '600'],
+  variable: '--font-jetbrains',
   display: 'swap',
 })
 
 export const metadata = {
-  title: 'Wasayuddin Syed — Software Engineer',
+  title: 'Wasayuddin Syed — Software Engineering Portfolio',
   description:
-    'Portfolio of Wasayuddin Syed — Software Engineering student at the University of Guelph specialising in Cybersecurity.',
+    'Software Engineering (Co-op) student at the University of Guelph specializing in Cybersecurity. Featured work: Cura (real-time ER triage platform), FocusIn (AI study blocker), Treasure Runner, and Job Vacancies Data Project.',
 }
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${syne.variable} ${dmMono.variable}`}>
-      <body className="font-mono bg-ink text-white antialiased">
+    <html
+      lang="en"
+      className={`${fraunces.variable} ${jakarta.variable} ${jetbrains.variable}`}
+    >
+      <body className="font-sans bg-paper text-ink antialiased selection:bg-forest-soft selection:text-forest-dark">
         {children}
       </body>
     </html>

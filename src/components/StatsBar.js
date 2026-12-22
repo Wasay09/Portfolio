@@ -2,30 +2,24 @@ import { stats } from '@/data/portfolio'
 
 export default function StatsBar() {
   return (
-    <div
-      className="reveal relative z-10 flex justify-center flex-wrap"
-      style={{
-        borderTop: '1px solid rgba(37,99,235,0.15)',
-        borderBottom: '1px solid rgba(37,99,235,0.15)',
-        background: 'rgba(10,15,30,0.7)',
-      }}
+    <section
+      aria-label="Key highlights"
+      className="relative z-10 border-y border-sand bg-linen/70"
     >
-      {stats.map((s, i) => (
-        <div
-          key={i}
-          className="flex-1 min-w-[130px] max-w-[220px] text-center py-8 px-6"
-          style={{
-            borderRight: i < stats.length - 1 ? '1px solid rgba(37,99,235,0.15)' : 'none',
-          }}
-        >
-          <span className="font-syne font-extrabold text-3xl text-blue-bright block leading-none">
-            {s.num}
-          </span>
-          <span className="font-mono text-xs tracking-widest uppercase text-white-muted block mt-2">
-            {s.label}
-          </span>
+      <div className="max-w-6xl mx-auto px-6 md:px-10 py-8 md:py-10">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-4 md:divide-x md:divide-sand-dark">
+          {stats.map((s, i) => (
+            <div key={i} className="text-center md:px-4">
+              <div className="font-display font-semibold text-3xl md:text-4xl text-forest tracking-tight leading-none">
+                {s.num}
+              </div>
+              <div className="font-mono text-[11px] uppercase tracking-wider text-stone mt-2">
+                {s.label}
+              </div>
+            </div>
+          ))}
         </div>
-      ))}
-    </div>
+      </div>
+    </section>
   )
 }

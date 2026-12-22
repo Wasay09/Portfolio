@@ -1,16 +1,23 @@
-export default function SectionHeader({ num, title }) {
+export default function SectionHeader({ num, eyebrow, title, subtitle }) {
   return (
-    <div className="reveal flex items-center gap-5 mb-14">
-      <span className="font-mono text-blue-bright text-xs tracking-widest uppercase shrink-0">
-        {num} /
-      </span>
-      <h2 className="font-syne font-extrabold text-4xl md:text-5xl text-white tracking-tight shrink-0">
+    <div className="reveal mb-12 md:mb-14">
+      <div className="flex items-center gap-3 mb-3">
+        <span className="font-mono text-xs font-medium text-terracotta tracking-widest">
+          {num}
+        </span>
+        <span className="w-8 h-px bg-terracotta/50" />
+        <span className="font-mono text-xs uppercase tracking-widest text-taupe">
+          {eyebrow}
+        </span>
+      </div>
+      <h2 className="font-display font-semibold text-3xl md:text-5xl text-ink tracking-[-0.02em] leading-[1.08]">
         {title}
       </h2>
-      <div
-        className="flex-1 h-px"
-        style={{ background: 'linear-gradient(90deg,rgba(37,99,235,0.4),transparent)' }}
-      />
+      {subtitle && (
+        <p className="font-sans text-base text-stone max-w-2xl mt-3 leading-relaxed">
+          {subtitle}
+        </p>
+      )}
     </div>
   )
 }
