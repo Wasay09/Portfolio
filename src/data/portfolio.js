@@ -16,7 +16,7 @@ export const profile = {
   // Replace with your exact LinkedIn profile URL to display a direct LinkedIn link
   linkedin: 'https://www.linkedin.com/in/wasay-syed-2b3500331/',
   summary:
-    'I love building things that solve real problems, whether its a cool app, a new AI-powered tool, or something that makes everyday life easier. I am always curious about new technologies, experimenting with ideas, and finding new ways to turn them into something real.',
+    'I love building things that solve real problems, whether its a cool app, a new AI tool, or something that makes everyday life easier. I am always curious about new technologies, experimenting with ideas, and finding new ways to turn them into something real.',
 }
 
 export const stats = [
